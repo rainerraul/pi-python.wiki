@@ -1,1 +1,1 @@
-Welcome to the pi-weather wiki!
+Welcome to the pi-wiki!
